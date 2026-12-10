@@ -1,0 +1,159 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 01:56+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+#: src/wagtail_cookie_consent/apps.py:8 src/wagtail_cookie_consent/models.py:86
+#: src/wagtail_cookie_consent/models.py:87
+msgid "Cookie consent"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:34
+msgid "We use cookies"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:37
+msgid ""
+"Some cookies are needed for this site to work. With your permission, we'd "
+"also like to use optional cookies. You can change your choice at any time "
+"under Cookie settings."
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:41
+msgid "Accept all"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:42
+msgid "Necessary only"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:43
+msgid "Customize"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:44
+#: src/wagtail_cookie_consent/templatetags/wagtail_cookie_consent.py:30
+msgid "Cookie settings"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:45
+msgid "Save my choices"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:46
+msgid "Close"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:47
+msgid "Necessary"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:49
+msgid ""
+"Needed for the site to work, such as keeping you signed in and protecting "
+"forms. They're always on."
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:52
+msgid "Analytics"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:54
+msgid "Help us understand how the site is used, so we can improve it."
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:56
+msgid "Marketing"
+msgstr ""
+
+#: src/wagtail_cookie_consent/banner.py:58
+msgid "Used by embedded content, such as videos, and by advertising."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:10
+msgid "Everyone"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:11
+msgid "No one"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:14
+msgid "show the banner to"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:19
+msgid ""
+"Everyone: each visitor gets the banner on their first visit. No one: the "
+"banner and the Cookie settings link are off."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:24
+msgid "analytics"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:27
+msgid "When this is on, visitors choose whether to allow analytics cookies."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:31
+msgid "marketing"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:34
+msgid ""
+"When this is on, visitors choose whether to allow marketing cookies, such as "
+"those of embedded videos and ads."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:39
+msgid "title"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:42
+msgid "Leave it blank for the default: \"We use cookies\"."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:45
+msgid "text"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:47
+msgid "Leave it blank for the default text."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:51
+msgid "privacy notice"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:56
+msgid "The banner links to this page."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:68
+msgid "Categories shown"
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:70
+msgid ""
+"Necessary cookies are always on, and visitors aren't asked about them. With "
+"neither category checked there's nothing to ask, so the banner is off."
+msgstr ""
+
+#: src/wagtail_cookie_consent/models.py:81
+msgid "Wording"
+msgstr ""

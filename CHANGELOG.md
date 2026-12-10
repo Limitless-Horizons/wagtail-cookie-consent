@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-09
+
+### Added
+
+- The package can be translated. `src/wagtail_cookie_consent/locale/` holds the message catalog, with `en` as the source, and the published package includes the compiled catalogs. No translations are included yet.
+
+### Fixed
+
+- `just makemessages` writes the package's strings to the package's own `locale/` folder.
+
 ## [0.2.2] - 2026-12-09
 
 ### Changed
@@ -49,7 +59,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `WAGTAIL_COOKIE_CONSENT_HIDE_FROM_BOTS`, a Django setting for showing the banner in browser tests.
 - Support for Wagtail 7.4, 8.0 and 8.1.
 
-[Unreleased]: https://github.com/Limitless-Horizons/wagtail-cookie-consent/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/Limitless-Horizons/wagtail-cookie-consent/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/Limitless-Horizons/wagtail-cookie-consent/compare/v0.2.2...v0.3.0
 [0.2.2]: https://github.com/Limitless-Horizons/wagtail-cookie-consent/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/Limitless-Horizons/wagtail-cookie-consent/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/Limitless-Horizons/wagtail-cookie-consent/compare/v0.1.1...v0.2.0
