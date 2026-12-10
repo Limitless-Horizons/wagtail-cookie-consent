@@ -10,7 +10,7 @@ Claude Code was used with oversight by the maintainer.
 
 The banner is [vanilla-cookieconsent](https://github.com/orestbida/cookieconsent), which ships inside the package, so nothing loads from a third party.
 
-It doesn't block or load other scripts for you, and it doesn't delete cookies another script has set: your analytics or other code acts on the visitor's choice (see [Act on the visitor's choice](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/act-on-the-choice.md)). It also doesn't decide what your site has to ask about; check the rules that apply to your site.
+It doesn't block or load other scripts for you, and it doesn't delete cookies another script has set: your analytics or other code acts on the visitor's choice (see [Act on the visitor's choice](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#act-on-the-visitors-choice)). It also doesn't decide what your site has to ask about; check the rules that apply to your site.
 
 ## Progress so far
 
@@ -18,11 +18,11 @@ It doesn't block or load other scripts for you, and it doesn't delete cookies an
 - The choice is remembered for 182 days, in a cookie on the visitor's device.
 - A **Cookie settings** link reopens the choices, so a visitor can change or withdraw them at any time.
 - The choice is announced to the page when it's made, when it changes, and on each later page load.
-- A page of your own can [show and change the choice](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/build-your-own-consent-page.md).
+- A page of your own can [show and change the choice](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#build-your-own-consent-page).
 - The banner is kept out of preview views automatically (non-configurable).
-- Settings available under Settings → Cookie consent: see the [settings reference](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference/settings.md).
+- Settings available under Settings → Cookie consent: see the [settings reference](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference.md#settings).
 
-The banner on a visitor's first visit, here with a site's own [colors](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/change-the-colors.md):
+The banner on a visitor's first visit, here with a site's own [colors](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#change-the-colors):
 
 ![The cookie banner in the corner of a page, with Accept all, Necessary only and Customize buttons and a Privacy notice link](https://raw.githubusercontent.com/Limitless-Horizons/wagtail-cookie-consent/main/docs/images/banner.jpg)
 
@@ -83,16 +83,16 @@ The choices that **Customize** and the **Cookie settings** link open:
 
 The banner's scripts and stylesheet are among the package's static files. On a deployed site, run `collectstatic` after you install or upgrade the package, as for any app's static files.
 
-Then follow [Getting started](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/tutorial/getting-started.md) to see the banner and hear a visitor's choice.
+Then follow [Getting started](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/tutorial.md) to see the banner and hear a visitor's choice.
 
 ## Documentation
 
-The [documentation](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/README.md) is in four parts:
+The [documentation](https://github.com/Limitless-Horizons/wagtail-cookie-consent/tree/main/docs) is in four parts:
 
-- **Tutorial:** [Getting started](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/tutorial/getting-started.md).
-- **How-to guides:** [add the Cookie settings link](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/add-the-cookie-settings-link.md), [act on the visitor's choice](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/act-on-the-choice.md), [build your own consent page](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/build-your-own-consent-page.md), [change the colors](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/change-the-colors.md), [add the banner to other templates](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/add-the-banner-to-other-templates.md), [see the banner in browser tests](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/see-the-banner-in-browser-tests.md), and [troubleshoot](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to/troubleshoot.md).
-- **Reference:** [settings](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference/settings.md), [template tags](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference/template-tags.md), and the [script API](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference/script-api.md).
-- **Explanation:** [how the banner works](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/explanation/how-the-banner-works.md), and [privacy](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/explanation/privacy.md).
+- **Tutorial:** [Getting started](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/tutorial.md).
+- **How-to guides:** [add the Cookie settings link](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#add-the-cookie-settings-link), [act on the visitor's choice](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#act-on-the-visitors-choice), [build your own consent page](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#build-your-own-consent-page), [change the colors](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#change-the-colors), [add the banner to other templates](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#add-the-banner-to-templates-outside-your-base-template), [see the banner in browser tests](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#see-the-banner-in-browser-tests), and [troubleshoot](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/how-to.md#troubleshoot).
+- **Reference:** [settings](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference.md#settings), [template tags](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference.md#template-tags), and the [script API](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/reference.md#script-api).
+- **Explanation:** [how the banner works](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/explanation.md#how-the-banner-works), and [privacy](https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/explanation.md#privacy).
 
 ## Links
 

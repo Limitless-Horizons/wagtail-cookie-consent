@@ -1,4 +1,4 @@
-# Getting started
+# Tutorial: getting started
 
 From installing the package to seeing the banner on your site and hearing a visitor's choice. You need a Wagtail site.
 
@@ -59,7 +59,7 @@ The banner's scripts and stylesheet are among the package's static files. On a d
 
 Visit your site in a private window. The banner appears in the corner of the page. Choose **Accept all** or **Necessary only**, and it's gone on the next page; the Cookie settings link in your footer brings the choices back.
 
-Nothing there? See [Troubleshoot](../how-to/troubleshoot.md).
+Nothing there? See [Troubleshoot](how-to.md#troubleshoot).
 
 ## Hear the choice
 
@@ -77,6 +77,6 @@ Your browser's console shows the choice, such as `{ analytics: true, marketing: 
 
 ## Next
 
-- Make your scripts follow the choice: [Act on the visitor's choice](../how-to/act-on-the-choice.md).
-- Match the banner to your site: [Change the colors](../how-to/change-the-colors.md).
-- What the banner does and doesn't do: [How the banner works](../explanation/how-the-banner-works.md).
+- Make your scripts follow the choice: [Act on the visitor's choice](how-to.md#act-on-the-visitors-choice).
+- Match the banner to your site: [Change the colors](how-to.md#change-the-colors).
+- What the banner does and doesn't do: [How the banner works](explanation.md#how-the-banner-works).
