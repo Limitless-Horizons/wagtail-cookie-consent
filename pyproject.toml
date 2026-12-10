@@ -40,7 +40,7 @@ dependencies = [
 Homepage = "https://github.com/Limitless-Horizons/wagtail-cookie-consent"
 Repository = "https://github.com/Limitless-Horizons/wagtail-cookie-consent"
 Changelog = "https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/CHANGELOG.md"
-Documentation = "https://github.com/Limitless-Horizons/wagtail-cookie-consent/blob/main/docs/README.md"
+Documentation = "https://github.com/Limitless-Horizons/wagtail-cookie-consent/tree/main/docs"
 Issues = "https://github.com/Limitless-Horizons/wagtail-cookie-consent/issues"
 # Add funding link if needed.
 # Funding = "https://github.com/Limitless-Horizons/wagtail-cookie-consent"
